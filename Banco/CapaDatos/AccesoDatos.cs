@@ -1,0 +1,7 @@
+using System; using System.Configuration; using System.Data; using System.Data.SqlClient;
+namespace Banco.CapaDatos { public static class AccesoDatos {
+ public static DataTable Tabla(string sp, params SqlParameter[] ps){ using(var c=new SqlConnection(ConfigurationManager.ConnectionStrings["conexion"].ConnectionString)) using(var q=new SqlCommand(sp,c)){q.CommandType=CommandType.StoredProcedure; if(ps!=null)q.Parameters.AddRange(ps); using(var a=new SqlDataAdapter(q)){var t=new DataTable();a.Fill(t);return t;}}}
+ public static int Ejecutar(string sp, params SqlParameter[] ps){using(var c=new SqlConnection(ConfigurationManager.ConnectionStrings["conexion"].ConnectionString))using(var q=new SqlCommand(sp,c)){q.CommandType=CommandType.StoredProcedure;if(ps!=null)q.Parameters.AddRange(ps);c.Open();return q.ExecuteNonQuery();}}
+ public static object Escalar(string sp, params SqlParameter[] ps){using(var c=new SqlConnection(ConfigurationManager.ConnectionStrings["conexion"].ConnectionString))using(var q=new SqlCommand(sp,c)){q.CommandType=CommandType.StoredProcedure;if(ps!=null)q.Parameters.AddRange(ps);c.Open();return q.ExecuteScalar();}}
+ public static SqlParameter P(string n, object v){return new SqlParameter(n,v??DBNull.Value);}
+ }}

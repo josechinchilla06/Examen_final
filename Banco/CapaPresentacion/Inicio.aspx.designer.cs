@@ -1,0 +1,1 @@
+namespace Banco.CapaPresentacion { public partial class Inicio : System.Web.UI.Page { protected global::System.Web.UI.WebControls.Literal litNombre; } }

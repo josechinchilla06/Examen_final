@@ -1,0 +1,1 @@
+namespace Banco.CapaPresentacion { public partial class Resultado : System.Web.UI.Page { protected global::System.Web.UI.WebControls.Literal litNota; protected global::System.Web.UI.WebControls.Literal litEstado; protected global::System.Web.UI.WebControls.GridView gvDetalle; } }

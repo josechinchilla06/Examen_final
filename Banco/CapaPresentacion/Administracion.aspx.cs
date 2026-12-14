@@ -1,0 +1,1 @@
+using System;namespace Banco.CapaPresentacion{public partial class Administracion:System.Web.UI.Page{protected void Page_Load(object s,EventArgs e){if(Session["idUsuario"]==null)Response.Redirect("../Login.aspx");else if(Convert.ToString(Session["rol"])!="Administrador")Response.Redirect("Inicio.aspx");}}}

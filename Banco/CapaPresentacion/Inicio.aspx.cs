@@ -1,0 +1,1 @@
+using System;namespace Banco.CapaPresentacion{public partial class Inicio:System.Web.UI.Page{protected void Page_Load(object s,EventArgs e){if(Session["idUsuario"]==null)Response.Redirect("../Login.aspx");litNombre.Text=Server.HtmlEncode(Convert.ToString(Session["nombre"]));}}}

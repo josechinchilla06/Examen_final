@@ -1,0 +1,1 @@
+namespace Banco.CapaPresentacion { public partial class Historial : System.Web.UI.Page { protected global::System.Web.UI.WebControls.GridView gv; } }
