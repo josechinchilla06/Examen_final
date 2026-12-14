@@ -69,10 +69,7 @@
   <ItemGroup>
     <Content Include="basedatos\basedatos.txt" />
     <Content Include="CapaPresentacion\AdminPreguntas.aspx" />
-    <Content Include="CapaPresentacion\Clientes.aspx" />
     <Content Include="CapaPresentacion\Inicio.aspx" />
-    <Content Include="CapaPresentacion\Menu.aspx" />
-    <Content Include="CapaPresentacion\Notafinal.aspx" />
     <Content Include="CapaPresentacion\Personas.aspx" />
     <Content Include="CapaPresentacion\Preguntas.aspx" />
     <Content Include="CapaPresentacion\Usuarios.aspx" />
@@ -127,13 +124,6 @@
     <Compile Include="CapaPresentacion\AdminPreguntas.aspx.cs.cs">
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="CapaPresentacion\Clientes.aspx.cs">
-      <DependentUpon>Clientes.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="CapaPresentacion\Clientes.aspx.designer.cs">
-      <DependentUpon>Clientes.aspx</DependentUpon>
-    </Compile>
     <Compile Include="CapaPresentacion\Personas.aspx.cs">
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
@@ -164,20 +154,6 @@
     </Compile>
     <Compile Include="CapaPresentacion\Inicio.aspx.designer.cs">
       <DependentUpon>Inicio.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="CapaPresentacion\Menu.aspx.cs">
-      <DependentUpon>Menu.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="CapaPresentacion\Menu.aspx.designer.cs">
-      <DependentUpon>Menu.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="CapaPresentacion\Notafinal.aspx.cs">
-      <DependentUpon>Notafinal.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="CapaPresentacion\Notafinal.aspx.designer.cs">
-      <DependentUpon>Notafinal.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\Preguntas.aspx.cs">
       <DependentUpon>Preguntas.aspx</DependentUpon>
